@@ -26,10 +26,10 @@ export const projects: Project[] = [
     href: "https://github.com/nickl-dev/url-shortener-simple"
   },
   {
-    title: "Crown Clothing",
+    title: "auth",
     description: "E-commerce clothing store.",
-    tags: ["React", "Firebase"],
-    href: "https://github.com/nickl-dev/crown-clothing"
+    tags: ["TypeScript", "React", "Node", "Postgres (Supabase)"],
+    href: "https://github.com/nickl-dev/auth"
   },
   {
     title: "SmartBrain  ",
