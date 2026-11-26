@@ -4,6 +4,7 @@ import "./globals.css";
 import { site } from "@/lib/content";
 
 export const metadata: Metadata = {
+  metadataBase: "https://nicklal.vercel.app",
   title: `${site.name} | ${site.role}`,
   description: site.about,
   openGraph: {
