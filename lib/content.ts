@@ -27,7 +27,7 @@ export const projects: Project[] = [
   },
   {
     title: "auth",
-    description: "E-commerce clothing store.",
+    description: "Simple auth app. Register, log in, log out.",
     tags: ["TypeScript", "React", "Node", "Postgres (Supabase)"],
     href: "https://github.com/nickl-dev/auth"
   },
