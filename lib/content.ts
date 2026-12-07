@@ -20,10 +20,11 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: "URL Shortener",
-    description: "Shrinks long URLs into short, shareable links.",
-    tags: ["TypeScript", "React", "Node"],
-    href: "https://github.com/nickl-dev/url-shortener-simple"
+    title: "Weight tracker",
+    description:
+      "Log your weight in seconds and see the real trend, not the daily noise.",
+    tags: ["TypeScript", "React", "Node", "Postgres (Supabase)"],
+    href: "https://github.com/nickl-dev/weight-tracker"
   },
   {
     title: "auth",
@@ -32,10 +33,9 @@ export const projects: Project[] = [
     href: "https://github.com/nickl-dev/auth"
   },
   {
-    title: "SmartBrain  ",
-    description:
-      "Paste an image link and it finds and identifies the faces in it.",
-    tags: ["React", "Node"],
-    href: "https://github.com/nickl-dev/smartbrain"
+    title: "URL Shortener",
+    description: "Shrinks long URLs into short, shareable links.",
+    tags: ["TypeScript", "React", "Node"],
+    href: "https://github.com/nickl-dev/url-shortener-simple"
   }
 ];
